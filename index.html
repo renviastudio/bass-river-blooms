@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bass River Blooms — Fresh blooms from your local flower truck</title>
+  <meta name="description" content="Bass River Blooms is Dolly, a vintage flower truck bringing locally grown bouquets to Cape Cod. Book a pop-up or catch us at the market.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%233e4c3c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23e4531b'/%3E%3C/svg%3E">
+</head>
+<body id="top" class="bg-cream font-sans text-ink antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-ink/5 bg-cream/95 backdrop-blur">
+    <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-2">
+        <button id="menu-btn" type="button" class="grid size-10 place-items-center rounded-full text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom md:hidden" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="sr-only">Menu</span>
+          <svg data-icon="open" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h12" stroke-linecap="round"/>
+          </svg>
+          <svg data-icon="close" class="hidden size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <nav class="hidden items-center gap-2 md:flex" aria-label="Primary">
+          <a href="#about" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white transition hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">about</a>
+          <a href="#services" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white transition hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">services</a>
+        </nav>
+      </div>
+
+      <a href="#top" class="justify-self-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom" aria-label="Bass River Blooms, home">
+        <svg viewBox="0 0 86 86" class="size-14 sm:size-16" aria-hidden="true">
+          <circle cx="43" cy="43" r="41" fill="none" stroke="#2c3428" stroke-width="1.25"/>
+          <circle cx="43" cy="43" r="37.5" fill="none" stroke="#2c3428" stroke-width="0.6"/>
+          <text x="43" y="20" text-anchor="middle" fill="#2c3428" font-family="Outfit, sans-serif" font-size="7.5" letter-spacing="1.5">BASS RIVER</text>
+          <g transform="translate(43 44)">
+            <g fill="#e4531b">
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2"/>
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2" transform="rotate(60)"/>
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2" transform="rotate(120)"/>
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2" transform="rotate(180)"/>
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2" transform="rotate(240)"/>
+              <ellipse cx="0" cy="-8" rx="3.6" ry="6.2" transform="rotate(300)"/>
+            </g>
+            <circle r="3.4" fill="#f4efe6" stroke="#2c3428" stroke-width="0.6"/>
+            <circle r="1.6" fill="#7d9a45"/>
+          </g>
+          <text x="43" y="74" text-anchor="middle" fill="#2c3428" font-family="Outfit, sans-serif" font-size="7.5" letter-spacing="1.8">BLOOMS</text>
+        </svg>
+      </a>
+
+      <div class="flex items-center justify-end gap-2">
+        <nav class="hidden items-center gap-2 md:flex" aria-label="More">
+          <a href="#gallery" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white transition hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">gallery</a>
+          <a href="#contact" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white transition hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">contact</a>
+        </nav>
+        <a href="#find" class="grid size-8 place-items-center rounded-full bg-leaf text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream" aria-label="Where to find us">
+          <svg viewBox="0 0 24 24" class="size-4" fill="currentColor" aria-hidden="true">
+            <path d="M12 3c2 3 2.2 5.2 1.6 7.2C16.8 9.2 19 8 21 8c-1 3.2-3.2 5.2-6.2 6.2C15.2 16.6 15 19 14.2 21 10 20.2 7 17.2 6.2 13.2 4 13.6 2.4 12.6 1.5 11c2.2-.2 4-.8 5.4-2C6.2 6.4 7.4 4.2 12 3Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-ink/10 px-4 py-3 md:hidden">
+      <nav class="flex flex-col items-start gap-2" aria-label="Mobile">
+        <a href="#about" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white">about</a>
+        <a href="#services" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white">services</a>
+        <a href="#gallery" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white">gallery</a>
+        <a href="#contact" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white">contact</a>
+        <a href="#find" class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white">where to find us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="relative overflow-hidden px-4 pb-4 pt-8 sm:px-6 sm:pt-12">
+      <div class="relative mx-auto max-w-4xl px-1 sm:px-16">
+        <div class="absolute left-0 top-1 hidden w-16 -rotate-12 sm:block md:w-20" aria-hidden="true">
+          <svg viewBox="0 0 80 104" class="w-full drop-shadow-sm">
+            <rect x="3" y="3" width="74" height="98" rx="2" fill="#fbf7f1" stroke="#5c4334" stroke-width="1.2" stroke-dasharray="2.2 2.2"/>
+            <text x="40" y="16" text-anchor="middle" fill="#5c4334" font-family="Outfit, sans-serif" font-size="7" letter-spacing="1.4">CAPE COD</text>
+            <ellipse cx="30" cy="46" rx="16" ry="11" fill="#f0b429" transform="rotate(-18 30 46)"/>
+            <ellipse cx="50" cy="46" rx="16" ry="11" fill="#e4531b" transform="rotate(18 50 46)"/>
+            <ellipse cx="32" cy="60" rx="11" ry="9" fill="#f4d58a" transform="rotate(-12 32 60)"/>
+            <ellipse cx="50" cy="60" rx="11" ry="9" fill="#e7a0c4" transform="rotate(14 50 60)"/>
+            <rect x="38.5" y="38" width="2.4" height="28" rx="1" fill="#5c4334"/>
+            <circle cx="36" cy="36" r="2" fill="#5c4334"/>
+            <circle cx="44" cy="35" r="2" fill="#5c4334"/>
+            <text x="40" y="90" text-anchor="middle" fill="#5c4334" font-family="Fraunces, serif" font-size="11">10¢</text>
+          </svg>
+        </div>
+        <div class="absolute right-0 top-0 hidden w-28 sm:block md:-right-4 md:w-36" aria-hidden="true">
+          <svg viewBox="0 0 180 110" class="w-full">
+            <circle cx="30" cy="40" r="12" fill="#e4531b"/>
+            <circle cx="50" cy="32" r="13" fill="#f2c14e"/>
+            <circle cx="68" cy="42" r="11" fill="#e7a0c4"/>
+            <circle cx="44" cy="48" r="8" fill="#fff6ea"/>
+            <path d="M6 52h80v22a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8V52Z" fill="#6d9144"/>
+            <path d="M86 46h34l28 20v16H86V46Z" fill="#5f8338"/>
+            <path d="M98 52h18l12 12H98V52Z" fill="#d7eef6"/>
+            <circle cx="40" cy="86" r="13" fill="#243026"/>
+            <circle cx="40" cy="86" r="5" fill="#f4efe6"/>
+            <circle cx="124" cy="86" r="13" fill="#243026"/>
+            <circle cx="124" cy="86" r="5" fill="#f4efe6"/>
+            <rect x="146" y="74" width="14" height="5" rx="1.5" fill="#c6b4e6"/>
+          </svg>
+        </div>
+
+        <div class="mb-3 flex items-end justify-between sm:hidden" aria-hidden="true">
+          <svg viewBox="0 0 80 104" class="w-14 -rotate-12">
+            <rect x="3" y="3" width="74" height="98" rx="2" fill="#fbf7f1" stroke="#5c4334" stroke-width="1.4" stroke-dasharray="2.2 2.2"/>
+            <ellipse cx="30" cy="48" rx="16" ry="11" fill="#f0b429" transform="rotate(-18 30 48)"/>
+            <ellipse cx="50" cy="48" rx="16" ry="11" fill="#e4531b" transform="rotate(18 50 48)"/>
+            <rect x="38.5" y="40" width="2.4" height="26" rx="1" fill="#5c4334"/>
+          </svg>
+          <svg viewBox="0 0 180 110" class="w-24">
+            <circle cx="30" cy="40" r="12" fill="#e4531b"/>
+            <circle cx="50" cy="32" r="13" fill="#f2c14e"/>
+            <circle cx="68" cy="42" r="11" fill="#e7a0c4"/>
+            <path d="M6 52h80v22a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8V52Z" fill="#6d9144"/>
+            <path d="M86 46h34l28 20v16H86V46Z" fill="#5f8338"/>
+            <circle cx="40" cy="86" r="13" fill="#243026"/>
+            <circle cx="124" cy="86" r="13" fill="#243026"/>
+          </svg>
+        </div>
+
+        <h1 class="text-center font-display text-[clamp(3.25rem,14vw,8.5rem)] leading-[0.8] text-bloom">
+          <span class="block">FRESH</span>
+          <span class="block">BLOOMS</span>
+        </h1>
+        <p class="mt-1 px-2 text-center font-script text-[clamp(1.7rem,5vw,3rem)] leading-tight text-brown sm:text-5xl">from your local flower truck</p>
+        <div class="mt-5 text-center">
+          <a href="#contact" data-intent="popup" class="inline-block rounded-full bg-lavender px-5 py-2 text-[11px] font-medium tracking-[0.18em] text-white uppercase transition hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">Book a pop-up</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-4">
+      <img src="./assets/images/van.jpg" alt="A sunny yellow vintage van" width="1800" height="1200" class="h-40 w-full object-cover sm:h-64 md:h-[440px]">
+      <img src="./assets/images/bouquet.jpg" alt="A peach and cream garden bouquet" width="1400" height="1400" class="h-40 w-full object-cover sm:h-64 md:h-[440px]">
+      <img src="./assets/images/ranunculus.jpg" alt="A tight bunch of blush ranunculus" width="1400" height="1867" class="h-40 w-full object-cover sm:h-64 md:h-[440px]">
+      <img src="./assets/images/tulips.jpg" alt="Red and white tulips against a blue sky" width="1400" height="2100" class="h-40 w-full object-cover object-[center_30%] sm:h-64 md:h-[440px]">
+    </div>
+
+    <div class="overflow-hidden border-y border-ink/10 bg-cream">
+      <div class="animate-marquee flex w-max hover:[animation-play-state:paused]">
+        <p class="shrink-0 py-2.5 pr-8 text-[11px] tracking-[0.22em] text-moss uppercase sm:tracking-[0.28em]">
+          Bringing vibrant, locally-grown blooms to Cape Cod <span class="px-3" aria-hidden="true">·</span> Your local flower truck <span class="px-3" aria-hidden="true">·</span> Bringing vibrant, locally-grown blooms to Cape Cod <span class="px-3" aria-hidden="true">·</span> Your local flower truck <span class="px-3" aria-hidden="true">·</span>
+        </p>
+        <p class="shrink-0 py-2.5 pr-8 text-[11px] tracking-[0.22em] text-moss uppercase sm:tracking-[0.28em]" aria-hidden="true">
+          Bringing vibrant, locally-grown blooms to Cape Cod <span class="px-3">·</span> Your local flower truck <span class="px-3">·</span> Bringing vibrant, locally-grown blooms to Cape Cod <span class="px-3">·</span> Your local flower truck <span class="px-3">·</span>
+        </p>
+      </div>
+    </div>
+
+    <section id="find" class="scroll-mt-24 bg-moss text-cream">
+      <div class="mx-auto grid max-w-6xl items-start gap-12 px-4 py-14 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-16">
+        <div>
+          <h2 class="font-display text-[clamp(2.75rem,10vw,3.75rem)] leading-[0.85]">
+            <span class="block">WHERE <span class="font-script text-[0.85em] font-medium text-[#f6e7c1]">to</span></span>
+            <span class="block">FIND US</span>
+          </h2>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-cream/85 sm:text-base">Catch Dolly cruising around Cape Cod this season! Check our calendar to see where we'll be popping up next.</p>
+          <button id="know-btn" type="button" class="mt-6 rounded-full border border-cream/70 px-4 py-1.5 text-[11px] tracking-[0.16em] uppercase transition hover:bg-cream hover:text-moss focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream" aria-expanded="false" aria-controls="know-form">Stay in the know</button>
+          <form id="know-form" class="mt-4 hidden max-w-xs" hidden>
+            <label for="know-email" class="mb-1 block text-xs tracking-[0.16em] uppercase text-cream/70">Email</label>
+            <div class="flex flex-col gap-2 sm:flex-row">
+              <input id="know-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com" class="min-w-0 flex-1 rounded-full bg-cream px-4 py-2 text-sm text-ink outline-none placeholder:text-ink/40 focus:ring-2 focus:ring-lavender">
+              <button type="submit" class="rounded-full bg-lavender px-4 py-2 text-[11px] tracking-[0.14em] text-white uppercase hover:bg-lavender-deep">Join</button>
+            </div>
+          </form>
+          <figure class="mt-10 w-40 rotate-[-7deg] bg-white p-2 pb-8 text-ink shadow-xl sm:w-44">
+            <img src="./assets/images/bouquet.jpg" alt="Bouquet from a Bass River Blooms stop" width="1400" height="1400" class="aspect-square w-full object-cover">
+            <figcaption class="mt-2 text-center font-script text-xl text-brown">market day</figcaption>
+          </figure>
+        </div>
+
+        <div class="min-w-0">
+          <h3 class="mb-4 text-center font-display text-2xl tracking-wide sm:text-3xl">APRIL 2025</h3>
+          <div class="relative">
+            <table class="w-full border-collapse text-left">
+              <caption class="sr-only">April 2025 pop-up calendar for Bass River Blooms</caption>
+              <thead>
+                <tr class="text-[10px] tracking-[0.12em] text-cream/60 uppercase sm:tracking-[0.16em]">
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Su</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Mo</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Tu</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">We</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Th</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Fr</th>
+                  <th scope="col" class="px-0.5 pb-2 font-medium sm:px-1">Sa</th>
+                </tr>
+              </thead>
+              <tbody class="text-[11px] sm:text-xs">
+                <tr>
+                  <td class="h-14 border border-cream/20 p-1 align-top text-cream/35 sm:h-20">30</td>
+                  <td class="border border-cream/20 p-1 align-top text-cream/35">31</td>
+                  <td class="border border-cream/20 p-1 align-top">1</td>
+                  <td class="border border-cream/20 p-1 align-top">2</td>
+                  <td class="border border-cream/20 p-1 align-top">3</td>
+                  <td class="border border-cream/20 p-1 align-top">4</td>
+                  <td class="border border-cream/20 p-1 align-top">5</td>
+                </tr>
+                <tr>
+                  <td class="h-14 border border-cream/20 p-1 align-top sm:h-20">6</td>
+                  <td class="border border-cream/20 p-1 align-top">7</td>
+                  <td class="border border-cream/20 p-1 align-top">8</td>
+                  <td class="border border-cream/20 p-1 align-top">
+                    <span class="flex items-start justify-between gap-1">9
+                      <svg class="size-3.5 shrink-0 text-bloom sm:size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1.4 2.6 1.2 4.6.4 6.4 2.2-.8 4.2-1.6 6.6-1.4-1.2 2.6-3 4.2-5.4 5.2.6 2.2.4 4.2-.2 6.3-3-.8-5.4-3.2-6.2-6.2-1.6.4-3 .2-4.4-.6 1.6-.6 2.8-1.4 3.6-2.6C5.2 7.6 6.6 4.8 12 2Z"/></svg>
+                    </span>
+                    <span class="mt-1 hidden text-[10px] leading-tight text-cream/85 lg:block">Dennis Village Farmers Market</span>
+                  </td>
+                  <td class="border border-cream/20 p-1 align-top">10</td>
+                  <td class="border border-cream/20 p-1 align-top">11</td>
+                  <td class="border border-cream/20 p-1 align-top">12</td>
+                </tr>
+                <tr>
+                  <td class="h-14 border border-cream/20 p-1 align-top sm:h-20">13</td>
+                  <td class="border border-cream/20 p-1 align-top">14</td>
+                  <td class="border border-cream/20 p-1 align-top">15</td>
+                  <td class="border border-cream/20 p-1 align-top">16</td>
+                  <td class="border border-cream/20 p-1 align-top">
+                    <span>17</span>
+                    <span class="mt-1 hidden text-[10px] leading-tight text-cream/85 lg:block">Cape Cod Beer (Brewstable)</span>
+                  </td>
+                  <td class="border border-cream/20 p-1 align-top">18</td>
+                  <td class="border border-cream/20 p-1 align-top">19</td>
+                </tr>
+                <tr>
+                  <td class="h-14 border border-cream/20 p-1 align-top sm:h-20">20</td>
+                  <td class="border border-cream/20 p-1 align-top">21</td>
+                  <td class="border border-cream/20 p-1 align-top">22</td>
+                  <td class="border border-cream/20 p-1 align-top">23</td>
+                  <td class="border border-cream/20 p-1 align-top">
+                    <span class="flex items-start justify-between gap-1">24
+                      <svg class="size-3.5 shrink-0 text-bloom sm:size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1.4 2.6 1.2 4.6.4 6.4 2.2-.8 4.2-1.6 6.6-1.4-1.2 2.6-3 4.2-5.4 5.2.6 2.2.4 4.2-.2 6.3-3-.8-5.4-3.2-6.2-6.2-1.6.4-3 .2-4.4-.6 1.6-.6 2.8-1.4 3.6-2.6C5.2 7.6 6.6 4.8 12 2Z"/></svg>
+                    </span>
+                    <span class="mt-1 hidden text-[10px] leading-tight text-cream/85 lg:block">Dennis Village Farmers Market</span>
+                  </td>
+                  <td class="border border-cream/20 p-1 align-top">25</td>
+                  <td class="border border-cream/20 p-1 align-top">26</td>
+                </tr>
+                <tr>
+                  <td class="h-14 border border-cream/20 p-1 align-top sm:h-20">27</td>
+                  <td class="border border-cream/20 p-1 align-top">28</td>
+                  <td class="border border-cream/20 p-1 align-top">29</td>
+                  <td class="border border-cream/20 p-1 align-top">30</td>
+                  <td class="border border-cream/20 p-1 align-top text-cream/35">1</td>
+                  <td class="border border-cream/20 p-1 align-top text-cream/35">2</td>
+                  <td class="border border-cream/20 p-1 align-top text-cream/35">3</td>
+                </tr>
+              </tbody>
+            </table>
+            <svg class="pointer-events-none absolute -bottom-4 left-6 w-10 sm:left-1/3 sm:w-12" viewBox="0 0 70 50" aria-hidden="true">
+              <ellipse cx="26" cy="24" rx="16" ry="12" fill="#e4531b" transform="rotate(-20 26 24)"/>
+              <ellipse cx="46" cy="24" rx="16" ry="12" fill="#f2c14e" transform="rotate(18 46 24)"/>
+              <ellipse cx="28" cy="32" rx="10" ry="8" fill="#e7a0c4"/>
+              <rect x="33" y="14" width="2" height="22" rx="1" fill="#5c4334"/>
+            </svg>
+          </div>
+          <ul class="mt-8 space-y-2 text-sm lg:hidden">
+            <li><span class="font-medium">Apr 9</span> — Dennis Village Farmers Market</li>
+            <li><span class="font-medium">Apr 17</span> — Cape Cod Beer (Brewstable)</li>
+            <li><span class="font-medium">Apr 24</span> — Dennis Village Farmers Market</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4 py-14 sm:px-6 sm:py-20">
+      <div class="mx-auto flex max-w-5xl flex-col items-center gap-8 md:flex-row md:justify-center md:gap-10">
+        <img src="./assets/images/lotus.jpg" alt="A single pink lotus bloom" width="1400" height="984" class="size-28 -rotate-6 border-4 border-white object-cover shadow-lg sm:size-40">
+        <div class="max-w-xl text-center">
+          <h2 class="font-display text-[clamp(2.6rem,9vw,4.5rem)] leading-[0.86] text-bloom">
+            <span class="block">GET YOUR</span>
+            <span class="block">FLOWER FIX</span>
+          </h2>
+          <p class="mx-auto mt-4 max-w-md text-sm leading-relaxed text-ink/80 sm:text-base">From make-your-own bouquet pop-ups to private events, Bass River Blooms brings the flower party to you.</p>
+        </div>
+        <img src="./assets/images/tulips-jar.jpg" alt="Pink tulips tied in a glass jar" width="1000" height="1500" loading="lazy" class="size-24 rotate-6 border-4 border-white object-cover shadow-lg sm:size-36">
+      </div>
+    </section>
+
+    <section id="events" class="scroll-mt-24 px-4 pb-14 sm:px-6 sm:pb-16">
+      <div class="mx-auto max-w-6xl border-t border-ink/15 pt-8">
+        <div class="grid items-start gap-4 md:grid-cols-[220px_1fr] md:gap-16">
+          <h2 class="flex items-center gap-2 font-serif text-3xl">
+            <svg viewBox="0 0 24 24" class="size-6 shrink-0 text-bloom" fill="currentColor" aria-hidden="true"><path d="M12 2c1.4 2.6 1.2 4.6.4 6.4 2.2-.8 4.2-1.6 6.6-1.4-1.2 2.6-3 4.2-5.4 5.2.6 2.2.4 4.2-.2 6.3-3-.8-5.4-3.2-6.2-6.2-1.6.4-3 .2-4.4-.6 1.6-.6 2.8-1.4 3.6-2.6C5.2 7.6 6.6 4.8 12 2Z"/></svg>
+            Private Events
+          </h2>
+          <div>
+            <p class="max-w-xl text-sm leading-relaxed text-ink/80 sm:text-base">Turn your celebration into something extraordinary with our vintage flower truck. Perfect for bridal showers, baby showers, birthdays, corporate events, and more.</p>
+            <p class="mt-3 max-w-xl text-sm leading-relaxed text-ink/80 sm:text-base">Host the afternoon with a Bass River Blooms pop-up at your Cape Cod gathering.</p>
+          </div>
+        </div>
+        <ul class="mt-10 grid gap-4 md:grid-cols-3">
+          <li class="rounded-3xl bg-paper p-6">
+            <h3 class="font-serif text-2xl">Showers</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">Bridal and baby showers, with a make-your-own bar in the driveway.</p>
+          </li>
+          <li class="rounded-3xl bg-paper p-6">
+            <h3 class="font-serif text-2xl">Birthdays</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">A backyard bunch station. Guests leave with stems, not just cake.</p>
+          </li>
+          <li class="rounded-3xl bg-paper p-6">
+            <h3 class="font-serif text-2xl">Corporate</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">Office lawns and team days. Dolly parks, you pick the color.</p>
+          </li>
+        </ul>
+        <a href="#contact" data-intent="event" class="mt-8 inline-block rounded-full bg-moss px-5 py-2 text-[11px] tracking-[0.16em] text-cream uppercase hover:bg-moss-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">Plan an event</a>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-24 border-t border-ink/10 bg-paper">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 sm:px-6 sm:py-16 md:grid-cols-2 md:gap-10">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-brown uppercase">About</p>
+          <h2 class="mt-2 font-display text-4xl leading-none sm:text-5xl">Dolly, the flower truck</h2>
+          <p class="mt-5 text-sm leading-relaxed text-ink/80 sm:text-base">Bass River Blooms is a flower truck named Dolly and a season of locally grown color. We load the buckets in the morning, cruise Cape Cod, and sell bunches until the bed is empty.</p>
+          <p class="mt-3 text-sm leading-relaxed text-ink/80 sm:text-base">No studio, no long counter. Just fresh stems, a vintage truck, and a reason to stay outside a little longer.</p>
+        </div>
+        <img src="./assets/images/poppies.jpg" alt="Orange poppies growing in a sunny field" width="1200" height="800" loading="lazy" class="h-64 w-full object-cover shadow-md sm:h-80">
+      </div>
+    </section>
+
+    <section id="services" class="scroll-mt-24 px-4 py-14 sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-6xl">
+        <p class="text-[11px] tracking-[0.28em] text-brown uppercase">Services</p>
+        <h2 class="mt-2 font-display text-4xl leading-none text-bloom sm:text-5xl">How a stop works</h2>
+        <ul class="mt-8 grid gap-4 md:grid-cols-3">
+          <li class="border border-ink/10 bg-cream p-6">
+            <p class="font-script text-3xl text-brown">01</p>
+            <h3 class="mt-1 font-serif text-2xl">Pop-up bouquet bar</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">Pull up, choose your stems, and tie a bunch on the spot. Market wraps and front-yard parties both count.</p>
+          </li>
+          <li class="border border-ink/10 bg-cream p-6">
+            <p class="font-script text-3xl text-brown">02</p>
+            <h3 class="mt-1 font-serif text-2xl">The market route</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">Dennis Village Farmers Market and a few favorite Cape stops. The April calendar is the map.</p>
+            <a href="#find" class="mt-4 inline-block text-sm text-bloom underline decoration-bloom/40 underline-offset-4">See the route</a>
+          </li>
+          <li class="border border-ink/10 bg-cream p-6">
+            <p class="font-script text-3xl text-brown">03</p>
+            <h3 class="mt-1 font-serif text-2xl">Private events</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">Showers, birthdays, and office afternoons. Tell us the date and Dolly comes to you.</p>
+            <a href="#contact" data-intent="event" class="mt-4 inline-block text-sm text-bloom underline decoration-bloom/40 underline-offset-4">Request a date</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="scroll-mt-24 bg-moss px-4 py-14 text-cream sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-6xl">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="text-[11px] tracking-[0.28em] text-cream/60 uppercase">Gallery</p>
+            <h2 class="mt-2 font-display text-4xl leading-none sm:text-5xl">From the buckets</h2>
+          </div>
+          <p class="max-w-xs text-sm text-cream/75">A few of the bunches, fields, and market mornings. Tap a photo to open it.</p>
+        </div>
+        <div class="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3">
+          <button type="button" class="group col-span-2 overflow-hidden md:col-span-1 md:row-span-2" data-gallery="./assets/images/sunflower.jpg" data-alt="A sunflower standing over a field" aria-label="Open photo: a sunflower standing over a field">
+            <img src="./assets/images/sunflower.jpg" alt="" width="1200" height="1800" loading="lazy" class="h-64 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-72 md:h-full">
+          </button>
+          <button type="button" class="group overflow-hidden" data-gallery="./assets/images/poppies.jpg" data-alt="Orange poppies against a blue sky" aria-label="Open photo: orange poppies against a blue sky">
+            <img src="./assets/images/poppies.jpg" alt="" width="1200" height="800" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105">
+          </button>
+          <button type="button" class="group overflow-hidden" data-gallery="./assets/images/cosmos.jpg" data-alt="White cosmos on a pale blue background" aria-label="Open photo: white cosmos on a pale blue background">
+            <img src="./assets/images/cosmos.jpg" alt="" width="1200" height="1800" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105">
+          </button>
+          <button type="button" class="group overflow-hidden" data-gallery="./assets/images/roses.jpg" data-alt="A close pile of red roses" aria-label="Open photo: a close pile of red roses">
+            <img src="./assets/images/roses.jpg" alt="" width="1000" height="667" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105">
+          </button>
+          <button type="button" class="group overflow-hidden" data-gallery="./assets/images/rainbow-roses.jpg" data-alt="Rainbow roses packed in a crate" aria-label="Open photo: rainbow roses packed in a crate">
+            <img src="./assets/images/rainbow-roses.jpg" alt="" width="1200" height="1600" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105">
+          </button>
+          <button type="button" class="group col-span-2 overflow-hidden" data-gallery="./assets/images/begonias.jpg" data-alt="A bed of coral begonias" aria-label="Open photo: a bed of coral begonias">
+            <img src="./assets/images/begonias.jpg" alt="" width="1200" height="1726" loading="lazy" class="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-105">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="scroll-mt-24 px-4 py-14 sm:px-6 sm:py-16">
+      <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-2">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-brown uppercase">Contact</p>
+          <h2 class="mt-2 font-display text-5xl leading-none text-bloom sm:text-6xl">Say hello</h2>
+          <p class="mt-5 max-w-md text-sm leading-relaxed text-ink/80 sm:text-base">Book a pop-up, ask where Dolly is parked, or plan a private stop on the Cape.</p>
+          <p class="mt-6 font-script text-4xl text-brown">Cape Cod, Massachusetts</p>
+        </div>
+        <div>
+          <form id="contact-form" class="space-y-4" novalidate>
+            <div>
+              <label for="name" class="mb-1 block text-[11px] tracking-[0.16em] uppercase text-brown">Name</label>
+              <input id="name" name="name" type="text" required autocomplete="name" class="w-full border-b border-ink/20 bg-transparent py-2 outline-none focus:border-bloom">
+            </div>
+            <div>
+              <label for="email" class="mb-1 block text-[11px] tracking-[0.16em] uppercase text-brown">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" class="w-full border-b border-ink/20 bg-transparent py-2 outline-none focus:border-bloom">
+            </div>
+            <div>
+              <label for="plan" class="mb-1 block text-[11px] tracking-[0.16em] uppercase text-brown">What are you planning?</label>
+              <select id="plan" name="plan" class="w-full border-b border-ink/20 bg-transparent py-2 outline-none focus:border-bloom">
+                <option value="popup">A make-your-own pop-up</option>
+                <option value="event">A private event</option>
+                <option value="market">A market question</option>
+                <option value="hello">Just saying hello</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="mb-1 block text-[11px] tracking-[0.16em] uppercase text-brown">Note</label>
+              <textarea id="message" name="message" required rows="4" class="w-full resize-y border-b border-ink/20 bg-transparent py-2 outline-none focus:border-bloom"></textarea>
+            </div>
+            <p id="contact-error" class="hidden text-sm text-bloom" role="alert">Add your name, a real email, and a short note.</p>
+            <button type="submit" class="rounded-full bg-lavender px-5 py-2 text-[11px] tracking-[0.16em] text-white uppercase hover:bg-lavender-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bloom">Send a note</button>
+          </form>
+          <div id="contact-thanks" class="hidden bg-moss px-6 py-10 text-cream" role="status">
+            <p class="font-script text-4xl">You're in the notebook.</p>
+            <p class="mt-2 max-w-sm text-sm text-cream/85">Thanks for writing. We'll be in touch about the date, the town, and the bunches.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-moss-deep px-4 py-12 text-cream sm:px-6">
+    <div class="mx-auto flex max-w-6xl flex-col gap-8 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="font-display text-3xl leading-none">Bass River Blooms</p>
+        <p class="mt-2 font-script text-2xl text-[#f6e7c1]">your local flower truck</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-cream/80" aria-label="Footer">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#services" class="hover:text-white">Services</a>
+        <a href="#find" class="hover:text-white">Calendar</a>
+        <a href="#gallery" class="hover:text-white">Gallery</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </div>
+    <p class="mx-auto mt-10 max-w-6xl text-xs text-cream/50">Cape Cod · April 2025 route. Photos from Unsplash and Pexels.</p>
+  </footer>
+
+  <dialog id="lightbox" class="w-[min(94vw,920px)] max-h-[92vh] overflow-auto border-0 bg-transparent p-0 backdrop:bg-ink/75">
+    <div class="bg-paper p-3 shadow-2xl">
+      <img id="lightbox-img" alt="" class="max-h-[70vh] w-full bg-moss/10 object-contain">
+      <div class="flex items-center justify-between gap-4 px-1 pt-3">
+        <p id="lightbox-cap" class="min-w-0 font-script text-xl leading-tight text-brown sm:text-2xl"></p>
+        <form method="dialog" class="shrink-0">
+          <button class="rounded-full bg-lavender px-4 py-1.5 text-sm text-white hover:bg-lavender-deep">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

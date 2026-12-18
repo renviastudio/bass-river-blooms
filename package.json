@@ -1,0 +1,15 @@
+{
+  "name": "bass-river-blooms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-page site for Bass River Blooms, a Cape Cod flower truck. Built with Tailwind CSS.",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
